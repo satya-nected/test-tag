@@ -2,7 +2,7 @@
  "entityType": "variable",
  "data": {
   "createdAt": "2026-09-22T11:00:05.686Z",
-  "updatedAt": "2026-09-22T11:00:05.686Z",
+  "updatedAt": "2026-12-10T11:03:55.927203Z",
   "isDeleted": false,
   "entityId": "3561c8da-5a3d-4877-8d5d-2079b96a3228",
   "name": "str1",
@@ -10,7 +10,7 @@
   "scope": "workspace",
   "dataType": "string",
   "value": {
-   "data": "Atul",
+   "data": "Atull",
    "isSecret": false,
    "canReset": false
   },
